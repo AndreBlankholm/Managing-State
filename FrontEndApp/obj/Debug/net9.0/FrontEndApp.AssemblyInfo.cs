@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FrontEndApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+63e30a1929111e42bc4a8a7fc8ead08602e980f8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+982c91cc7255e88ecb6fbb686937cb301647308e")]
 [assembly: System.Reflection.AssemblyProductAttribute("FrontEndApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FrontEndApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

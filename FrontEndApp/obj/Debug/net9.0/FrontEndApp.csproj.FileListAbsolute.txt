@@ -1089,10 +1089,10 @@ C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\obj\Debug\net9.
 C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\obj\Debug\net9.0\webcil\Blazored.SessionStorage.wasm
 C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\obj\Debug\net9.0\compressed\s1awc6mn43-{0}-12n6dz54qr-12n6dz54qr.gz
 C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\obj\Debug\net9.0\compressed\q122h20njg-{0}-34xr2ein7y-34xr2ein7y.gz
-C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\bin\Debug\net9.0\wwwroot\_framework\FrontEndApp.atouo6zxw4.wasm
-C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\bin\Debug\net9.0\wwwroot\_framework\FrontEndApp.e0p8z8wfqi.pdb
-C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\bin\Debug\net9.0\wwwroot\_framework\FrontEndApp.atouo6zxw4.wasm.gz
-C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\bin\Debug\net9.0\wwwroot\_framework\FrontEndApp.e0p8z8wfqi.pdb.gz
-C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\obj\Debug\net9.0\compressed\966nnief7t-{0}-atouo6zxw4-atouo6zxw4.gz
-C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\obj\Debug\net9.0\compressed\0n0hdnfarw-{0}-e0p8z8wfqi-e0p8z8wfqi.gz
-C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\obj\Debug\net9.0\compressed\m5hlldvvgc-{0}-apsbgwbbj5-apsbgwbbj5.gz
+C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\bin\Debug\net9.0\wwwroot\_framework\FrontEndApp.f8ycsc9kkj.wasm
+C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\bin\Debug\net9.0\wwwroot\_framework\FrontEndApp.x9wya4unc6.pdb
+C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\bin\Debug\net9.0\wwwroot\_framework\FrontEndApp.f8ycsc9kkj.wasm.gz
+C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\bin\Debug\net9.0\wwwroot\_framework\FrontEndApp.x9wya4unc6.pdb.gz
+C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\obj\Debug\net9.0\compressed\966nnief7t-{0}-f8ycsc9kkj-f8ycsc9kkj.gz
+C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\obj\Debug\net9.0\compressed\0n0hdnfarw-{0}-x9wya4unc6-x9wya4unc6.gz
+C:\Users\ablan\Documents\Repos_Online\Managing-State\FrontEndApp\obj\Debug\net9.0\compressed\m5hlldvvgc-{0}-mgnixl5ih8-mgnixl5ih8.gz

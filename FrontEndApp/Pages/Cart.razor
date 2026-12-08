@@ -1,0 +1,43 @@
+@page "/cart"
+@inject Blazored.SessionStorage.ISessionStorageService SessionStorage
+<PageTitle>Cart</PageTitle>
+
+<h1>Shopping Cart</h1>
+
+<input @bind="newItem" placeholder="Enter item" />
+<button @onclick="AddItem">Add Item</button>
+<button @onclick="ClearCart">Clear Cart</button>    
+
+<ul>
+    @foreach (var item in cartItems)
+    {
+        <li>@item</li>
+    }
+</ul>
+
+@code {
+    private string newItem = string.Empty;
+
+    private List<string> cartItems = new List<string>();
+
+    private async Task AddItem()
+    {
+        cartItems.Add(newItem);
+        await SessionStorage.SetItemAsync("cartItems", cartItems);
+        Console.WriteLine("Item added to cart: " + newItem);
+        newItem = string.Empty; 
+        
+    }
+    private async Task ClearCart()
+    {
+        cartItems.Clear();
+        await SessionStorage.SetItemAsync("cartItems", cartItems);
+        Console.WriteLine("Cart cleared");
+    }
+protected override async Task OnInitializedAsync()
+    {
+        cartItems = await SessionStorage.GetItemAsync<List<string>>("cartItems") ?? new List<string>();
+    }
+
+
+}
