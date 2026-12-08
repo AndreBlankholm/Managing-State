@@ -2,17 +2,11 @@
 
 <PageTitle>Home</PageTitle>
 
-
-
 <h1>Daddys World</h1>
-<br />
 <h3>Theme Selector</h3>
 <button @onclick="ToggleTheme">Change Theme</button>
-<br />
-<br>
-
-<button @onclick="ClearStorage">
 <p>Current theme: @theme</p>
+<button @onclick="ClearStorage">Clear storage</button>
 
 @inject Blazored.LocalStorage.ILocalStorageService localStorage
 @inject Blazored.SessionStorage.ISessionStorageService sessionStorage
@@ -20,9 +14,10 @@
 @code {
     private string theme = "light";
 
-    private void ToggleTheme()
+    private async Task ToggleTheme()
     {
         theme = theme == "light" ? "dark" : "light";
+        await localStorage.SetItemAsync("User-theme", theme);
     }
 
     protected override async Task OnInitializedAsync()
@@ -33,16 +28,13 @@
             theme = savedTheme;
         }
     }
- private async Task ClearStorage()
+
+    private async Task ClearStorage()
     {
-    
-      localStorage.ClearAsync();
-      sessionStorage.ClearAsync();
+        await localStorage.ClearAsync();
+        await sessionStorage.ClearAsync();
+        theme = "light";
     }
-
 }
-
-
-   
 
 
