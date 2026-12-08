@@ -1,9 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "9TSepKa3cQ8=",
+  "dgSpecHash": "yU4ITaFEuCo=",
   "success": true,
   "projectFilePath": "C:\\Users\\ablan\\Documents\\Repos_Online\\Managing-State\\FrontEndApp\\FrontEndApp.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\ablan\\.nuget\\packages\\blazored.localstorage\\4.5.0\\blazored.localstorage.4.5.0.nupkg.sha512",
+    "C:\\Users\\ablan\\.nuget\\packages\\blazored.sessionstorage\\2.4.0\\blazored.sessionstorage.2.4.0.nupkg.sha512",
     "C:\\Users\\ablan\\.nuget\\packages\\microsoft.aspnetcore.authorization\\9.0.4\\microsoft.aspnetcore.authorization.9.0.4.nupkg.sha512",
     "C:\\Users\\ablan\\.nuget\\packages\\microsoft.aspnetcore.components\\9.0.4\\microsoft.aspnetcore.components.9.0.4.nupkg.sha512",
     "C:\\Users\\ablan\\.nuget\\packages\\microsoft.aspnetcore.components.analyzers\\9.0.4\\microsoft.aspnetcore.components.analyzers.9.0.4.nupkg.sha512",
@@ -30,10 +32,10 @@
     "C:\\Users\\ablan\\.nuget\\packages\\microsoft.jsinterop.webassembly\\9.0.4\\microsoft.jsinterop.webassembly.9.0.4.nupkg.sha512",
     "C:\\Users\\ablan\\.nuget\\packages\\microsoft.net.illink.tasks\\9.0.23\\microsoft.net.illink.tasks.9.0.23.nupkg.sha512",
     "C:\\Users\\ablan\\.nuget\\packages\\microsoft.net.sdk.webassembly.pack\\10.0.15\\microsoft.net.sdk.webassembly.pack.10.0.15.nupkg.sha512",
+    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.23\\microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512",
     "C:\\Users\\ablan\\.nuget\\packages\\microsoft.netcore.app.ref\\9.0.23\\microsoft.netcore.app.ref.9.0.23.nupkg.sha512",
     "C:\\Users\\ablan\\.nuget\\packages\\microsoft.netcore.app.runtime.mono.browser-wasm\\9.0.23\\microsoft.netcore.app.runtime.mono.browser-wasm.9.0.23.nupkg.sha512",
-    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.23\\microsoft.windowsdesktop.app.ref.9.0.23.nupkg.sha512",
-    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\9.0.23\\microsoft.aspnetcore.app.ref.9.0.23.nupkg.sha512"
+    "C:\\Users\\ablan\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\9.0.23\\microsoft.windowsdesktop.app.ref.9.0.23.nupkg.sha512"
   ],
   "logs": []
 }

@@ -1,8 +1,10 @@
 {
   "mainAssemblyName": "FrontEndApp",
   "resources": {
-    "hash": "sha256-YVyapl0pKtqqLSTVvxUn6XwvyzfpZ2fFEM6SYUNj0KI=",
+    "hash": "sha256-Y2vTGJY9v977QhAwR6DfKGiRZ2YpVQyA39JxeG1BeOc=",
     "fingerprinting": {
+      "Blazored.LocalStorage.12n6dz54qr.wasm": "Blazored.LocalStorage.wasm",
+      "Blazored.SessionStorage.34xr2ein7y.wasm": "Blazored.SessionStorage.wasm",
       "Microsoft.AspNetCore.Authorization.gf26ou9jj9.wasm": "Microsoft.AspNetCore.Authorization.wasm",
       "Microsoft.AspNetCore.Components.v3fd2n5hlr.wasm": "Microsoft.AspNetCore.Components.wasm",
       "Microsoft.AspNetCore.Components.Forms.n0ihslit6r.wasm": "Microsoft.AspNetCore.Components.Forms.wasm",
@@ -201,8 +203,8 @@
       "icudt_CJK.tjcz0u77k5.dat": "icudt_CJK.dat",
       "icudt_EFIGS.tptq2av103.dat": "icudt_EFIGS.dat",
       "icudt_no_CJK.lfu7j35m59.dat": "icudt_no_CJK.dat",
-      "FrontEndApp.k6n902w1nr.wasm": "FrontEndApp.wasm",
-      "FrontEndApp.lnj400yi0w.pdb": "FrontEndApp.pdb"
+      "FrontEndApp.37hnanbgyv.wasm": "FrontEndApp.wasm",
+      "FrontEndApp.qmmovzo2wx.pdb": "FrontEndApp.pdb"
     },
     "jsModuleNative": {
       "dotnet.native.1t8lwibe0f.js": "sha256-1feL7t30WjATvx7ccZ3reeAWcqfCss+zjzIz7J+TVuI="
@@ -223,6 +225,8 @@
       "System.Private.CoreLib.wejp19zmu1.wasm": "sha256-iEPGi1OS5IQuHAewjUSiRdMd3+Xdkmlu0NIN8J253Vc="
     },
     "assembly": {
+      "Blazored.LocalStorage.12n6dz54qr.wasm": "sha256-OaMAAd5n7ORfyur5e3QIyEVKJ76MKIvwbg7/icnnYcU=",
+      "Blazored.SessionStorage.34xr2ein7y.wasm": "sha256-nQXuCGHos7iwp2WxRUgarKmWgJYChaVQp2NajgNU3V8=",
       "Microsoft.AspNetCore.Authorization.gf26ou9jj9.wasm": "sha256-zPFXeeGdBs4UPBpbat5NEN4EI/Ig1eV4jzbgb6Pcurc=",
       "Microsoft.AspNetCore.Components.v3fd2n5hlr.wasm": "sha256-uxsAoGDTMmkORHVq8kyh/BB0ebk1uKUb97qNJkwZeRA=",
       "Microsoft.AspNetCore.Components.Forms.n0ihslit6r.wasm": "sha256-iRpIK6WbESudNMb4Gn8EobxIwBTS9CaF2sk8Lf6gpxo=",
@@ -412,10 +416,10 @@
       "WindowsBase.5lai2eowco.wasm": "sha256-GcDi5293y2A7oSiFYTbBTUe0d+ISbvgeel4ZNd8KkPM=",
       "mscorlib.wzkfrp7u5k.wasm": "sha256-9PjsU0gaxxz5Vyw++p9DeYUWLsaXbaMS2RbX6wmTUmk=",
       "netstandard.d82br99ghv.wasm": "sha256-DS8keXxU4eQpa1kIoiFxOA2Ii2g9hoNWSaVi8F8AnIE=",
-      "FrontEndApp.k6n902w1nr.wasm": "sha256-nGWfhPGntphN1yYK4gSaatvUtiMRttXzoVUgL1fQBAc="
+      "FrontEndApp.37hnanbgyv.wasm": "sha256-MZMyKB6Fad3Gj8WE9pyzAbAz7uE6TWQwm+CKZ2bTQMg="
     },
     "pdb": {
-      "FrontEndApp.lnj400yi0w.pdb": "sha256-gdxDuMnujGVt12nLz3nMEeyvZSyC/xKBWQDtqwWayAI="
+      "FrontEndApp.qmmovzo2wx.pdb": "sha256-knM6w+1De4sXa9fXckuN1of9V1SY46zod8NHr5WBsu4="
     }
   },
   "cacheBootResources": true,
