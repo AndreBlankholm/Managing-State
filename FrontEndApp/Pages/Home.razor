@@ -4,4 +4,39 @@
 
 <h1>Hello, world!</h1>
 
-Welcome to your new app.
+<h1>Theme Selector</h1>
+<button @onclick="ToggleTheme">Change Theme</button>
+<p>Current theme: @theme</p>
+
+@inject Blazored.LocalStorage.ILocalStorageService localStorage
+@inject Blazored.SessionStorage.ILocalStorageService sessionStorage
+
+@code {
+    private string theme = "light";
+
+    private void ToggleTheme()
+    {
+        theme = theme == "light" ? "dark" : "light";
+    }
+
+    private async Task SaveTheme()
+    {
+        await localStorage.SetItemAsync("theme", theme);
+    }
+
+    private async Task LoadTheme()
+    {
+        var savedTheme = await localStorage.GetItemAsync<string>("theme");
+        if (!string.IsNullOrEmpty(savedTheme))
+        {
+            theme = savedTheme;
+        }
+    }
+
+}
+
+
+
+
+
+
